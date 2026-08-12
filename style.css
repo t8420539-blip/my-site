@@ -1,0 +1,452 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at top, #1b1b27 0%, #09090d 45%, #050507 100%);
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 25px;
+}
+
+
+/* =========================
+   MENU
+========================= */
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 64px;
+    font-weight: 900;
+    letter-spacing: 7px;
+    margin-bottom: 12px;
+}
+
+h1 span {
+    opacity: 0.45;
+}
+
+.subtitle {
+    color: #888894;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 16px;
+    color: #aaaab5;
+    margin: 20px 0 15px;
+}
+
+
+/* TIL */
+
+.languages {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.language {
+    padding: 14px 22px;
+
+    border: 1px solid #30303a;
+    border-radius: 12px;
+
+    background: #121219;
+    color: white;
+
+    cursor: pointer;
+    font-size: 15px;
+
+    transition: 0.2s;
+}
+
+.language:hover {
+    background: #1c1c25;
+    transform: translateY(-2px);
+}
+
+.language.active {
+    background: white;
+    color: black;
+    border-color: white;
+}
+
+
+/* TEZLIK */
+
+.speeds {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+
+    margin-bottom: 35px;
+}
+
+.speed {
+    width: 170px;
+    height: 110px;
+
+    border: 1px solid #30303a;
+    border-radius: 15px;
+
+    background: #121219;
+    color: white;
+
+    cursor: pointer;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 7px;
+
+    transition: 0.2s;
+}
+
+.speed:hover {
+    background: #1c1c25;
+    transform: translateY(-3px);
+}
+
+.speed b {
+    font-size: 16px;
+}
+
+.speed small {
+    color: #777783;
+}
+
+.speed.active {
+    border-color: white;
+    background: #20202a;
+}
+
+
+/* BOSHLASH */
+
+#start {
+    width: 300px;
+    padding: 17px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: white;
+    color: black;
+
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+#start:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 35px rgba(255, 255, 255, 0.12);
+}
+
+.instagram {
+    margin-top: 30px;
+    color: #666672;
+    font-size: 14px;
+}
+
+.instagram b {
+    color: white;
+}
+
+
+/* =========================
+   GAME
+========================= */
+
+.game {
+    display: none;
+
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+
+/* O‘yin yuqori statistikasi */
+
+.game-top {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+
+    margin-bottom: 70px;
+}
+
+.game-top div {
+    min-width: 80px;
+}
+
+.game-top small {
+    display: block;
+    color: #777783;
+    font-size: 12px;
+    margin-bottom: 8px;
+    letter-spacing: 2px;
+}
+
+.game-top strong {
+    display: block;
+    font-size: 32px;
+}
+
+
+/* SO‘Z */
+
+.word-area {
+    width: 100%;
+}
+
+#word {
+    font-size: 48px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    min-height: 65px;
+
+    margin-bottom: 25px;
+}
+
+
+/* INPUT */
+
+#typingInput {
+    width: 100%;
+    max-width: 650px;
+
+    padding: 20px;
+
+    border: 2px solid #30303a;
+    border-radius: 14px;
+
+    background: #111118;
+    color: white;
+
+    outline: none;
+
+    font-size: 24px;
+    text-align: center;
+
+    transition: 0.2s;
+}
+
+#typingInput:focus {
+    border-color: white;
+    box-shadow: 0 0 25px rgba(255, 255, 255, 0.08);
+}
+
+
+/* PROGRESS */
+
+.progress {
+    width: 100%;
+    max-width: 650px;
+    height: 5px;
+
+    background: #1d1d25;
+
+    border-radius: 10px;
+
+    margin: 25px auto;
+    overflow: hidden;
+}
+
+#progressBar {
+    width: 100%;
+    height: 100%;
+
+    background: white;
+
+    transition: width 1s linear;
+}
+
+
+/* MENYUGA */
+
+#backToMenu {
+    margin-top: 25px;
+
+    padding: 12px 22px;
+
+    border: 1px solid #30303a;
+    border-radius: 10px;
+
+    background: transparent;
+    color: #888;
+
+    cursor: pointer;
+}
+
+#backToMenu:hover {
+    color: white;
+    border-color: white;
+}
+
+
+/* =========================
+   RESULT
+========================= */
+
+.result {
+    display: none;
+
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+.result-box {
+    background: #111118;
+
+    border: 1px solid #292934;
+    border-radius: 20px;
+
+    padding: 40px;
+}
+
+.result-box h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+
+.result-stat {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 16px 5px;
+
+    border-bottom: 1px solid #25252e;
+}
+
+.result-stat span {
+    color: #888;
+}
+
+.result-stat strong {
+    font-size: 24px;
+}
+
+
+/* RESULT TUGMALARI */
+
+#restart,
+#resultMenu {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 20px;
+
+    border-radius: 11px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+}
+
+#restart {
+    border: none;
+    background: white;
+    color: black;
+}
+
+#resultMenu {
+    border: 1px solid #33333d;
+    background: transparent;
+    color: white;
+}
+
+
+/* =========================
+   TELEFON
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 45px;
+        letter-spacing: 5px;
+    }
+
+    .subtitle {
+        font-size: 14px;
+    }
+
+    .languages {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .language {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .speeds {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .speed {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    #start {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .game-top {
+        gap: 30px;
+        margin-bottom: 50px;
+    }
+
+    .game-top strong {
+        font-size: 25px;
+    }
+
+    #word {
+        font-size: 35px;
+    }
+
+    #typingInput {
+        font-size: 20px;
+    }
+
+    .result-box {
+        padding: 25px;
+    }
+}

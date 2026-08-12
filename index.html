@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TezYoz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ASOSIY MENYU -->
+
+    <div class="container" id="menu">
+
+        <h1>TEZ<span>YOZ</span></h1>
+
+        <p class="subtitle">
+            Klaviaturada tez yozishni mashq qil!
+        </p>
+
+        <h2>🌐 Tilni tanlang</h2>
+
+        <div class="languages">
+
+            <button class="language active" data-lang="uz">
+                🇺🇿 O‘zbekcha
+            </button>
+
+            <button class="language" data-lang="ru">
+                🇷🇺 Русский
+            </button>
+
+            <button class="language" data-lang="en">
+                🇬🇧 English
+            </button>
+
+        </div>
+
+        <h2>⚡ Tezlikni tanlang</h2>
+
+        <div class="speeds">
+
+            <button class="speed" data-speed="slow">
+                🐢
+                <b>Sekin</b>
+                <small>Oson</small>
+            </button>
+
+            <button class="speed active" data-speed="medium">
+                ⚡
+                <b>O‘rtacha</b>
+                <small>Normal</small>
+            </button>
+
+            <button class="speed" data-speed="fast">
+                🚀
+                <b>Tez</b>
+                <small>Qiyin</small>
+            </button>
+
+        </div>
+
+        <button id="start">
+            ▶ BOSHLASH
+        </button>
+
+        <p class="instagram">
+            Instagram: <b>1.xolmurodovvv_</b>
+        </p>
+
+    </div>
+
+
+    <!-- O‘YIN -->
+
+    <div class="game" id="game">
+
+        <div class="game-top">
+
+            <div>
+                <small>VAQT</small>
+                <strong id="time">60</strong>
+            </div>
+
+            <div>
+                <small>WPM</small>
+                <strong id="wpm">0</strong>
+            </div>
+
+            <div>
+                <small>XATO</small>
+                <strong id="errors">0</strong>
+            </div>
+
+        </div>
+
+
+        <div class="word-area">
+
+            <div id="word">
+                boshlash
+            </div>
+
+            <input
+                type="text"
+                id="typingInput"
+                autocomplete="off"
+                autofocus
+                spellcheck="false"
+            >
+
+        </div>
+
+
+        <div class="progress">
+            <div id="progressBar"></div>
+        </div>
+
+
+        <button id="backToMenu">
+            ← Menyuga qaytish
+        </button>
+
+    </div>
+
+
+    <!-- NATIJA -->
+
+    <div class="result" id="result">
+
+        <div class="result-box">
+
+            <h1>🏆 NATIJA</h1>
+
+            <div class="result-stat">
+                <span>WPM</span>
+                <strong id="finalWpm">0</strong>
+            </div>
+
+            <div class="result-stat">
+                <span>Aniqlik</span>
+                <strong id="accuracy">100%</strong>
+            </div>
+
+            <div class="result-stat">
+                <span>Xatolar</span>
+                <strong id="finalErrors">0</strong>
+            </div>
+
+            <button id="restart">
+                🔄 QAYTA O‘YNASH
+            </button>
+
+            <button id="resultMenu">
+                ← MENYU
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
